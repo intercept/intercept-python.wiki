@@ -37,6 +37,7 @@ Building intercept-python is easy:
 - Starting a command prompt (see note from boost compiling!)
 - Create a sub directory (e.g `vcproj`) and change into it.
 - Run `cmake ..`.
+
 When using msvc:
 - Run `msbuild InterceptPython.sln`
 The resulting library will be in `Debug or `Release`. Keep this path open, we'll need it later one!
