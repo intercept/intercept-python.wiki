@@ -39,7 +39,8 @@ Building intercept-python is easy:
 - Run `cmake ..`.
 
 When using msvc:
-- Run `msbuild InterceptPython.sln`
+- Run `msbuild InterceptPython.sln` or `msbuild InterceptPython_x64.sln` depending on the architecture!
+
 The resulting library will be in `Debug or `Release`. Keep this path open, we'll need it later one!
 Note: You'll need to tell cmake explicitly that you want to compile x64. It's recommended to seperate the x86 from the x64 build!
 
