@@ -20,8 +20,11 @@ The compile scripts will use three enviroment variables.
 - `%BOOST_ROOT`: The boost root dir (the one containing `bootstrap.bat` and `index.htm`)
 - `%PYTHON_PATH_64`: Path to x64 Python.
 - `%PYTHON_PATH_86`: Path to x86 Python.
+
 Please set those variables now! If you only have one Python architecture skip this variable.
+
 To add them open the windows control panel, click on user accounts and then change my enviroment variables.
+
 After adding, restart your computer as thoses changes only take effect after a restart.
 
 # Compiling Boost
