@@ -29,7 +29,9 @@ After adding, restart your computer as thoses changes only take effect after a r
 
 # Compiling Boost
 Intercept-Python comes with a easy-to-use python script that compiles the needed Boost.Python libraries.
+
 *NOTE:* If you use Visual Studio 2017 as your compiler you MUST run the python script from the Developer Command Prompt!
+
 Run now `.\intercept-python\tools\BuildBoost.py`. If you haven't added python x64 to your enviroment variabeles, add `--no64` to the call. If you haven't aded x86, add `--no86`. If you have booth, just run the script without arguments.
 Compilation can take quite a while (~ 5 - 10 min). After that you should see compilation done.
 Boost.Python is now ready to use!
@@ -44,7 +46,8 @@ Building intercept-python is easy:
 When using msvc:
 - Run `msbuild InterceptPython.sln` or `msbuild InterceptPython_x64.sln` depending on the architecture!
 
-The resulting library will be in `Debug or `Release`. Keep this path open, we'll need it later one!
+The resulting library will be in `Debug` or `Release`. Keep this path open, we'll need it later one!
+
 Note: You'll need to tell cmake explicitly that you want to compile x64. It's recommended to seperate the x86 from the x64 build!
 
 # Setting up Intercept.
